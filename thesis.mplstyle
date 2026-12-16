@@ -1,0 +1,46 @@
+# thesis.mplstyle -- figure style for the analysis notebook
+#
+# Data colours are Okabe-Ito and assigned per tool in the notebook, never via the
+# cycle: D-DATS #0072B2, 5-2-1 criteria #E69F00, MANAGE-PD #D55E00.
+# Around the data: ink #2E3A4A for text, slate #47596E for axes and reference lines,
+# a warm hairline grid.
+
+font.family:        sans-serif
+font.sans-serif:    Arial, Helvetica, TeX Gyre Heros, Liberation Sans, DejaVu Sans
+font.size:          9
+axes.titlesize:     9
+axes.labelsize:     9
+xtick.labelsize:    8
+ytick.labelsize:    8
+legend.fontsize:    8
+
+text.color:         2E3A4A
+axes.labelcolor:    2E3A4A
+axes.edgecolor:     47596E
+axes.linewidth:     0.8
+axes.spines.top:    False
+axes.spines.right:  False
+xtick.color:        47596E
+ytick.color:        47596E
+xtick.labelcolor:   2E3A4A
+ytick.labelcolor:   2E3A4A
+
+# Grid is opt-in per axes (one axis only, behind the data); these are its defaults.
+axes.grid:          False
+axes.axisbelow:     True
+grid.color:         e1e0d9
+grid.linewidth:     0.5
+grid.linestyle:     -
+
+lines.linewidth:    1.8
+legend.frameon:     False
+axes.prop_cycle:    cycler('color', ['0072B2', 'E69F00', 'D55E00', '009E73', '56B4E9', 'CC79A7'])
+
+figure.figsize:     4.8, 3.6
+figure.facecolor:   white
+axes.facecolor:     white
+savefig.facecolor:  white
+savefig.bbox:       tight
+savefig.dpi:        300
+pdf.fonttype:       42
+ps.fonttype:        42

@@ -1,0 +1,11 @@
+# Python 3.13; versions used for the reported results
+numpy==2.4.0
+pandas==2.3.3
+scipy==1.16.3
+statsmodels==0.14.6
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+dcurves==1.1.7
+ipykernel==7.1.0
+nbconvert==7.17.1

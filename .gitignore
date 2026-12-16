@@ -1,0 +1,5 @@
+# The input data and generated figures are never committed
+data/*
+!data/README.md
+figures/
+.ipynb_checkpoints/
