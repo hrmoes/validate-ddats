@@ -42,7 +42,7 @@ draw_figure4 <- function() {
     col.smooth = DDATS, lwd.smooth = 2,
     col.ideal = SLATE, lty.ideal = 2, lwd.ideal = 1,
     statloc = FALSE,          # the package box is replaced by the annotation below
-    legendloc = c(0.5, 0.2),  # default (0.5, 0.27) sat on the logistic line
+    legendloc = c(0.5, 0.2),  # clear of the logistic line
     xlab = "Predicted probability",
     ylab = "Observed proportion"
   )

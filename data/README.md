@@ -12,7 +12,7 @@ values in `validate_cases.csv` use a decimal comma.
 | `record` | study number |
 | `imp_filter` | 1 = hybrid case with imputed values (sensitivity analyses only), 0 = complete case |
 | `retro_hybrid` | 1 = one of the 40 cases from the retrospective chart review, empty otherwise |
-| `center` | participating center, A-D |
+| `center` | participating center, A-D; empty for the 40 cases from the retrospective chart review |
 | `expertpanel` | expert panel verdict (reference standard): eligible / not eligible for referral |
 | `geslacht`, `leeftijd`, `ziekteduur` | sex, age (years), disease duration (years) |
 | `partner`, `mantelzorg`, `woonsit` | living with a partner, informal caregiver, living situation |

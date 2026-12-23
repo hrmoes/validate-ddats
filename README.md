@@ -12,7 +12,7 @@ The D-DATS calculator itself is available at www.d-dats.com.
 
 | file | what it produces |
 |---|---|
-| `01_main_analysis.ipynb` | Tables 1-3, Figures 2, 3 and 5, Supplementary Figs. 2-6, Supplementary Tables 6, 7, 9-11, Supplementary Notes 1, 3, 4 and 6, the inter-rater reliability of the expert panel, the O/E ratio, and the data file for the calibration analysis |
+| `01_main_analysis.ipynb` | Tables 1-3, Figures 2, 3 and 5, Supplementary Figs. 2-6, Supplementary Tables 6-11, Supplementary Notes 1 and 3-6, the inter-rater reliability of the expert panel, the O/E ratio, and the data file for the calibration analysis |
 | `Calibration_Analysis_R.ipynb` | calibration slope and intercept (`val.prob.ci.2`, CalibrationCurves), recalibrated model |
 | `figure4_calibration.R` | Figure 4 (called from the R notebook) |
 | `thesis.mplstyle` | figure style used by the Python notebook |
@@ -23,8 +23,9 @@ The D-DATS calculator itself is available at www.d-dats.com.
 ## Outputs
 
 Both notebooks are saved with their outputs, so the results can be checked against
-the manuscript without the data. The outputs are aggregate only: no patient-level rows,
-and no minimum or maximum values.
+the manuscript without the data. The outputs contain summary statistics and figures,
+no patient-level rows. One figure (Supplementary Fig. 5) plots the D-DATS score of each
+case with the expert panel verdict, as in the manuscript.
 
 ## Data
 
