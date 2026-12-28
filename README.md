@@ -2,7 +2,7 @@
 
 Analysis code for the manuscript *External validation of D-DATS for device-aided therapy
 referral in Parkinson's disease* (VALIDATE study), which compares the Device-Aided
-Therapy Selection tool (D-DATS) with the 5-2-1 criteria and MANAGE-PD in a Dutch
+Therapy Screening tool (D-DATS) with the 5-2-1 criteria and MANAGE-PD in a Dutch
 multicenter cohort (N = 250; primary analysis on 164 complete cases), with an expert
 panel verdict as reference standard.
 
