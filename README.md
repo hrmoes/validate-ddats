@@ -69,4 +69,6 @@ including rerunning and adapting the analysis.
 
 ## Citation
 
-[Manuscript reference to be added on publication.]
+Moes HR, Buskens E, Portman A, et al. External validation of D-DATS for device-aided
+therapy referral in Parkinson's disease. medRxiv [Preprint]. 2026 Dec 29.
+https://doi.org/10.64898/2026.12.28.26371595
